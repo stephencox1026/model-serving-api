@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+*.log
+.DS_Store
+# Keep model.pkl out of git; regenerate with train.py (or use a release asset / LFS)
+model.pkl
