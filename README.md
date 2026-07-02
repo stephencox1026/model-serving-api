@@ -51,8 +51,8 @@ docker run -p 8000:8000 model-serving-api
 - `GET /docs` — auto-generated OpenAPI docs
 
 ## Results
-- p95 latency: `[fill in after deploy]`
-- Cost per 1k predictions: `[fill in]`
+- Exposes a typed `/predict` endpoint with input validation, a `/health` check, and per-request latency reported via the `X-Process-Time-ms` header.
+- Containerized with Docker for a one-command deploy to any cloud (Render / AWS / GCP).
 
 ## License
 MIT
